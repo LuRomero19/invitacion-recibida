@@ -1,0 +1,703 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#21182f">
+    <title>Mi recibida | Luciana Romero</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="jimin.js" defer></script>
+</head>
+<body>
+
+    <audio id="musica-fondo" loop preload="auto">
+        <source src="assets/musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="control-musica" aria-label="Pausar música" hidden>♫</button>
+
+    <!-- BIENVENIDA LUOS -->
+
+    <section id="bienvenida" class="bienvenida">
+
+        <div class="luos-barra">
+            <span>LuOS 26.0</span>
+            <span class="luos-online"></span>
+        </div>
+
+        <div class="binario-fondo" aria-hidden="true">
+            <span>01</span>
+            <span>10</span>
+        </div>
+
+        <div class="luos-contenido">
+
+            <div class="luos-titulo">
+                <h1>Welcome.</h1>
+                <p>Una nueva versión está por comenzar.</p>
+            </div>
+
+            <div class="sobre-contenedor">
+
+                <button id="abrir-invitacion"
+                        class="sobre"
+                        aria-label="Abrir invitación">
+
+                    <svg viewBox="0 0 80 60"
+                         shape-rendering="crispEdges"
+                         aria-hidden="true">
+
+                        <path d="M6 5H74V9H78V51H74V55H6V51H2V9H6Z"
+                              fill="#e4c9ff"/>
+
+                        <rect x="6" y="9" width="68" height="42"
+                              fill="#9464bf"/>
+
+                        <path d="M6 51L40 22L74 51Z"
+                              fill="#ac7bd3"/>
+
+                        <path d="M6 9L40 38L74 9Z"
+                              fill="#c4a2ed"/>
+
+                        <path d="M6 9L40 38L74 9"
+                              fill="none"
+                              stroke="#e9d6ff"
+                              stroke-width="1.5"/>
+
+                        <path d="M31 29H37V33H43V29H49V39H45V43H40V47H35V43H31Z"
+                              fill="#583477"/>
+
+                    </svg>
+
+                    <span class="notificacion-sobre">1</span>
+
+                </button>
+
+            </div>
+
+            <div class="luos-usuario">
+                <h2>Luciana Romero</h2>
+                <p>1 invitación sin leer</p>
+            </div>
+
+            <p class="instruccion-sobre">
+                ↑ Tocá el sobre para abrir
+            </p>
+
+            <div class="firma-diva">
+                <span>&lt;div&gt;</span><span class="letra-diva">a</span><span class="cursor-diva">_</span>
+            </div>
+
+            <p class="diva-activada">DIVA MODE ACTIVATED</p>
+
+        </div>
+
+        <div class="luos-pie">
+
+            <div class="logo-bts-mini" aria-hidden="true">
+                <span></span>
+                <span></span>
+            </div>
+
+            <p>Powered by BTS &amp; caffeine</p>
+
+        </div>
+
+    </section>
+
+    <main id="invitacion" hidden>
+
+        <!-- PORTADA PRINCIPAL -->
+
+        <section class="portada">
+
+            <div class="portada-encabezado">
+
+                <p class="build-success">
+                    <span></span> BUILD SUCCESSFUL
+                </p>
+
+                <div class="logo-bts" aria-label="BTS">
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+            <div class="portada-titulo">
+
+                <h1>¡ME<br>RECIBO!</h1>
+
+                <h2>Luciana Romero</h2>
+
+            </div>
+
+            <div class="portada-personaje">
+
+                <div class="anio-fondo" aria-hidden="true">
+                    <span>20</span>
+                    <span>26</span>
+                </div>
+
+                <span class="destello destello-uno">✦</span>
+                <span class="destello destello-dos">✧</span>
+                <span class="destello destello-tres">✧</span>
+
+                <div class="firma-diva firma-portada">
+                    <span>&lt;div&gt;</span><span class="letra-diva">a</span><span class="cursor-diva">_</span>
+                </div>
+
+                <img src="assets/lu-graduada.png"
+                     class="lu-graduada"
+                     alt="Pequeña Lu graduada">
+
+            </div>
+
+            <div class="nuevo-rol">
+
+                <small>NEW ROLE UNLOCKED</small>
+
+                <p>Analista de Sistemas</p>
+
+            </div>
+
+        </section>
+
+        <!-- MI HISTORIA -->
+
+        <section class="mensaje">
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <img class="adorno"
+                     style="--x:4%;--y:24%;--tam:60px;--giro:-25deg;--op:.12"
+                     src="https://cdn.simpleicons.org/git/D9B8FF" alt="">
+
+                <img class="adorno monocromo"
+                     style="--x:86%;--y:7%;--tam:85px;--giro:20deg;--op:.10"
+                     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">
+
+                <span class="adorno" style="--x:13%;--y:3%;--tam:12px;--giro:-5deg">git commit -m "Lo logré"</span>
+                <span class="adorno" style="--x:88%;--y:63%;--tam:20px">▌</span>
+                <span class="adorno" style="--x:7%;--y:83%;--tam:25px">✧</span>
+                <span class="adorno" style="--x:66%;--y:94%;--tam:13px;--giro:6deg">Dream completed</span>
+
+            </div>
+
+            <div class="ventana-historia">
+
+                <div class="historia-cabecera">
+
+                    <div class="historia-archivo">
+                        <span>▤</span>
+                        <span>mi_historia.txt</span>
+                    </div>
+
+                    <div class="historia-controles" aria-hidden="true">
+                        <span>−</span>
+                        <span>□</span>
+                        <span>×</span>
+                    </div>
+
+                </div>
+
+                <div class="historia-contenido">
+
+                    <div class="historia-exito">
+                        ✓ Proceso completado exitosamente
+                    </div>
+
+                    <h2>Un sueño cumplido</h2>
+
+                    <p>
+                        Después de tantos intentos, errores,
+                        aprendizajes y noches sin dormir,
+                        finalmente llegó el momento de iniciar
+                        una nueva etapa.
+                    </p>
+
+                    <p>
+                        Y no quiero celebrarla sin las personas
+                        que fueron parte de este camino.
+                    </p>
+
+                    <div class="historia-estados">
+
+                        <div class="historia-fila">
+                            <span>Estado:</span>
+                            <span class="historia-ok">Sueño cumplido ♡</span>
+                        </div>
+
+                        <div class="historia-fila">
+                            <span>Nueva etapa:</span>
+                            <span>Lista para comenzar</span>
+                        </div>
+
+                    </div>
+
+                    <button type="button"
+                            class="boton continuar-historia"
+                            onclick="document.querySelector('.logros').scrollIntoView({block:'start'})">
+                        Continuar historia →
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="historia-frase">
+                ✧ Cada esfuerzo valió la pena ✧
+            </p>
+
+        </section>
+
+        <!-- CONSOLA PYTHON -->
+
+        <section class="logros">
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <span class="adorno terminal-tech"
+                      style="--x:4%;--y:13%;--tam:17px;--giro:-12deg;--op:.17">
+                    &gt;_ Codex
+                </span>
+
+                <span class="adorno" style="--x:79%;--y:5%;--tam:12px;--giro:8deg">Debugging life...</span>
+                <span class="adorno" style="--x:91%;--y:45%;--tam:70px;--giro:15deg;--op:.08">{ }</span>
+                <span class="adorno" style="--x:5%;--y:66%;--tam:13px">while True:</span>
+                <span class="adorno" style="--x:17%;--y:95%;--tam:12px;--giro:-6deg">return titulo</span>
+                <span class="adorno" style="--x:76%;--y:83%;--tam:25px">✦</span>
+
+            </div>
+
+            <p class="subtitulo">LOGRO DESBLOQUEADO</p>
+            <h2>Analista de Sistemas</h2>
+
+            <div class="consola-python">
+
+                <div class="consola-cabecera">
+
+                    <div class="consola-titulo">
+                        <img src="https://cdn.simpleicons.org/python/D9B8FF" alt="Python">
+                        <span>Python · graduacion.py</span>
+                    </div>
+
+                    <div class="consola-controles" aria-hidden="true">
+                        <span>−</span>
+                        <span>□</span>
+                        <span>×</span>
+                    </div>
+
+                </div>
+
+                <div class="consola-menu" aria-hidden="true">
+                    <span>File</span>
+                    <span>Edit</span>
+                    <span>Shell</span>
+                    <span>Run</span>
+                    <span>Help</span>
+                </div>
+
+                <div class="consola-contenido">
+
+                    <p class="comando">&gt;&gt;&gt; import graduacion</p>
+
+                    <p class="comando-secundario">
+                        &gt;&gt;&gt; Inicializando sistema...
+                    </p>
+
+                    <div class="lista-logros">
+
+                        <p>
+                            <span>Cargando conocimientos...</span>
+                            <span class="estado-ok">[OK]</span>
+                        </p>
+
+                        <p>
+                            <span>Verificando materias aprobadas...</span>
+                            <span class="estado-ok">[OK]</span>
+                        </p>
+
+                        <p>
+                            <span>Procesando noches sin dormir...</span>
+                            <span class="estado-ok">[OK]</span>
+                        </p>
+
+                        <p>
+                            <span>Superando errores y desafíos...</span>
+                            <span class="estado-ok">[OK]</span>
+                        </p>
+
+                        <p>
+                            <span>Validando aprendizajes...</span>
+                            <span class="estado-ok">[OK]</span>
+                        </p>
+
+                        <p>
+                            <span>Generando título profesional...</span>
+                            <span class="estado-ok">[OK]</span>
+                        </p>
+
+                    </div>
+
+                    <div class="estado-compilacion">
+                        <span id="estado-logro">Esperando ejecución...</span>
+                        <span id="porcentaje-logro">0%</span>
+                    </div>
+
+                    <div class="progreso-logro">
+                        <div id="avance-logro"></div>
+                    </div>
+
+                    <div id="mision-cumplida" hidden>
+
+                        <div class="resultado-consola">
+
+                            <p class="compilacion-exitosa">
+                                ✓ BUILD SUCCESSFUL
+                            </p>
+
+                            <p class="comando">
+                                &gt;&gt;&gt; graduada =
+                                <span class="valor-true">True</span>
+                            </p>
+
+                        </div>
+
+                        <div class="sorpresa-recibida">
+
+                            <h3>¡Misión cumplida!</h3>
+
+                            <img src="assets/recibida.png"
+                                 alt="Mi sueño cumplido"
+                                 class="foto-recibida">
+
+                            <p>Lo logramos, pequeña Lu. ♡</p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="cursor-consola">
+                        &gt;&gt;&gt; <span>▌</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CUENTA REGRESIVA -->
+
+        <section class="cuenta-regresiva">
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <span class="adorno"
+                      style="--x:6%;--y:16%;--tam:16px;--giro:-12deg;--op:.17">
+                    404: Sueño no encontrado
+                </span>
+
+                <span class="adorno" style="--x:83%;--y:8%;--tam:42px;--giro:15deg;--op:.10">503</span>
+                <span class="adorno" style="--x:72%;--y:41%;--tam:12px;--giro:7deg">Warning: Exceso de cafeína</span>
+                <span class="adorno" style="--x:19%;--y:56%;--tam:11px">RAM: 1%</span>
+                <span class="adorno" style="--x:2%;--y:75%;--tam:60px;--giro:-18deg;--op:.08">⌛</span>
+                <span class="adorno" style="--x:80%;--y:88%;--tam:15px;--giro:-6deg">ansiedad = inf</span>
+                <span class="adorno" style="--x:62%;--y:3%;--tam:17px">✧</span>
+
+            </div>
+
+            <div class="gatito-contenedor">
+
+                <button id="revelar-contador"
+                        class="globo-dialogo"
+                        aria-expanded="false"
+                        aria-controls="sorpresa-contador">
+
+                    ¿Querés saber cuánto falta?
+                    <small>Tocá para descubrirlo ♡</small>
+
+                </button>
+
+                <img src="assets/gatito.png"
+                     class="gatito"
+                     alt="Gatito sufriendo por los nervios">
+
+            </div>
+
+            <div id="sorpresa-contador" hidden>
+
+                <h2>¡Falta muy poquito!</h2>
+
+                <div class="contador">
+
+                    <div>
+                        <span id="dias">00</span>
+                        <small>Días</small>
+                    </div>
+
+                    <div>
+                        <span id="horas">00</span>
+                        <small>Horas</small>
+                    </div>
+
+                    <div>
+                        <span id="minutos">00</span>
+                        <small>Minutos</small>
+                    </div>
+
+                    <div>
+                        <span id="segundos">00</span>
+                        <small>Segundos</small>
+                    </div>
+
+                </div>
+
+                <p class="frase-gatito">
+                    Yo, entre la emoción, los nervios
+                    y la ansiedad de que llegue el día... ♡
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN DEL EVENTO -->
+
+        <section class="evento">
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <img class="adorno"
+                     style="--x:5%;--y:8%;--tam:100px;--giro:-23deg;--op:.09"
+                     src="https://cdn.simpleicons.org/github/D9B8FF" alt="">
+
+                <span class="adorno" style="--x:19%;--y:30%;--tam:13px;--giro:-8deg">save(date)</span>
+                <span class="adorno" style="--x:82%;--y:20%;--tam:16px;--giro:12deg">memory.save()</span>
+                <span class="adorno" style="--x:92%;--y:45%;--tam:90px;--giro:15deg;--op:.07">&lt;/&gt;</span>
+                <span class="adorno" style="--x:72%;--y:66%;--tam:11px">01010110</span>
+                <span class="adorno" style="--x:9%;--y:90%;--tam:24px">✧</span>
+                <span class="adorno" style="--x:63%;--y:94%;--tam:13px;--giro:-9deg">event.saved = True</span>
+
+            </div>
+
+            <img src="assets/tae.png"
+                 class="personaje-evento tae"
+                 alt="Taehyung graduado">
+
+            <img src="assets/jimin.png"
+                 class="personaje-evento jimin"
+                 alt="Jimin graduado">
+
+            <div class="icono-calendario" aria-hidden="true">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <rect x="3" y="5" width="18" height="16" rx="2"/>
+                    <path d="M16 3v4M8 3v4M3 10h18"/>
+                    <path d="M8 14h1m3 0h1m3 0h1"/>
+                    <path d="M8 17h1m3 0h1m3 0h1"/>
+
+                </svg>
+
+            </div>
+
+            <h2>Agendá la fecha</h2>
+
+            <p class="frase-ram">
+                Guardala en tu memoria permanente,<br>
+                que la RAM es volátil. ♡
+            </p>
+
+            <p class="fecha">28 · 12 · 2026</p>
+            <p>Lunes, 28 de diciembre</p>
+            <p class="hora-evento">18:00 hs</p>
+
+            <h3>¿Dónde?</h3>
+            <p>Alvarado 951, Salta</p>
+
+            <a class="boton"
+               href="https://www.google.com/maps/search/?api=1&query=Alvarado+951+Salta+Argentina"
+               target="_blank"
+               rel="noopener noreferrer">
+                Ver ubicación
+            </a>
+
+        </section>
+
+        <!-- AVISO WINDOWS -->
+
+        <section class="restricciones" id="aviso-windows">
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <span class="adorno" style="--x:6%;--y:12%;--tam:65px;--giro:-16deg;--op:.09">⚠</span>
+                <span class="adorno" style="--x:18%;--y:5%;--tam:12px">[SYSTEM WARNING]</span>
+                <span class="adorno" style="--x:84%;--y:36%;--tam:15px;--giro:12deg">Error 403</span>
+                <span class="adorno" style="--x:3%;--y:73%;--tam:11px">Access denied</span>
+                <span class="adorno" style="--x:67%;--y:94%;--tam:13px;--giro:-5deg">System safe ✓</span>
+
+            </div>
+
+            <div class="ventana-aviso">
+
+                <img src="assets/gatito-aviso.png"
+                     class="gatito-aviso"
+                     alt=""
+                     aria-hidden="true">
+
+                <div class="aviso-cabecera">
+
+                    <span>System Warning</span>
+
+                    <button type="button"
+                            aria-label="Cerrar aviso"
+                            onclick="document.getElementById('aviso-windows').hidden=true">
+                        ×
+                    </button>
+
+                </div>
+
+                <div class="aviso-contenido">
+
+                    <div class="aviso-icono" aria-hidden="true">
+
+                        <svg viewBox="0 0 40 40" width="36" height="36">
+                            <path d="M20 3 L38 35 H2 Z"
+                                  fill="#ffdf32" stroke="#333" stroke-width="2"/>
+                            <path d="M20 13 V24" stroke="#111" stroke-width="4"/>
+                            <circle cx="20" cy="29" r="2" fill="#111"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="aviso-texto">
+
+                        <h3>Información importante</h3>
+
+                        <p>
+                            Por disposición del Ministerio,
+                            no está permitido utilizar lanzanieves,
+                            harina, huevos, pintura ni papel picado
+                            en las inmediaciones del instituto,
+                            incluida la vereda de enfrente.
+                        </p>
+
+                        <p>
+                            Podremos continuar con los festejos
+                            y utilizar estos elementos una vez
+                            que estemos alejados del establecimiento,
+                            en un lugar permitido.
+                        </p>
+
+                        <p>
+                            ¡Celebremos sin generar errores en el sistema! ♡
+                        </p>
+
+                        <p>Gracias por acompañarme y comprender.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="aviso-acciones">
+
+                    <button type="button"
+                            onclick="document.getElementById('aviso-windows').hidden=true">
+                        Aceptar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONFIRMACIÓN -->
+
+        <section class="confirmacion">
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <img class="adorno"
+                     style="--x:83%;--y:17%;--tam:95px;--giro:20deg;--op:.09"
+                     src="https://cdn.simpleicons.org/docker/D9B8FF" alt="">
+
+                <img class="adorno"
+                     style="--x:8%;--y:65%;--tam:50px;--giro:-12deg;--op:.15"
+                     src="https://cdn.simpleicons.org/django/D9B8FF" alt="">
+
+                <span class="adorno" style="--x:15%;--y:9%;--tam:14px;--giro:-10deg">if titulo:</span>
+                <span class="adorno" style="--x:5%;--y:34%;--tam:12px;--giro:5deg">festejar()</span>
+                <span class="adorno" style="--x:74%;--y:57%;--tam:15px;--giro:7deg">party = True</span>
+                <span class="adorno" style="--x:88%;--y:84%;--tam:36px;--giro:15deg">♡</span>
+                <span class="adorno" style="--x:23%;--y:92%;--tam:11px">Modo festejo: ON</span>
+
+            </div>
+
+            <h2>¿Me acompañás?</h2>
+            <p>Me encantaría contar con tu presencia.</p>
+
+            <div class="fiesta-contenedor">
+
+                <div class="globo-dialogo globo-fiesta" style="cursor:default">
+                    ¡Después de tanto estudiar, toca festejar!
+                </div>
+
+                <div class="personaje-fiesta" style="cursor:default">
+
+                    <img src="assets/fiesta.png"
+                         class="imagen-fiesta"
+                         alt="Monstruito festejando">
+
+                </div>
+
+            </div>
+
+            <a class="boton"
+               href="https://wa.me/5493873072056?text=Hola%20Lu%21%20Confirmo%20mi%20asistencia%20a%20tu%20recibida."
+               target="_blank"
+               rel="noopener noreferrer">
+                Confirmar asistencia
+            </a>
+
+        </section>
+
+        <!-- CIERRE -->
+
+        <footer>
+
+            <div class="fondo-tech" aria-hidden="true">
+
+                <img class="adorno"
+                     style="--x:7%;--y:28%;--tam:100px;--giro:-20deg;--op:.08"
+                     src="https://cdn.simpleicons.org/react/D9B8FF" alt="">
+
+                <span class="adorno" style="--x:77%;--y:12%;--tam:15px;--giro:8deg">Hello, future!</span>
+                <span class="adorno" style="--x:89%;--y:59%;--tam:30px">✦</span>
+                <span class="adorno" style="--x:16%;--y:83%;--tam:12px;--giro:-6deg">git push origin futuro</span>
+                <span class="adorno" style="--x:69%;--y:90%;--tam:12px">return 0;</span>
+
+            </div>
+
+            <span>♡</span>
+            <h2>The best is yet to come.</h2>
+            <p>¡Te espero!</p>
+            <p>Luciana · 2026</p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
